@@ -16,15 +16,24 @@ export default {
     const projects = ref([
       {
         id: 1,
+        title: "Maison Ondine",
+        description: "Maison Ondine est la plateforme complète d'un salon de coiffure fictif du Marais, à Paris : site vitrine, réservation en ligne, espace client, et administration du salon. Projet personnel mené de la maquette à la mise en production.",
+        tags: ["Nuxt.js", "Vue.js", "TypeScript", "GSAP", "Responsive", "CI/CD", "PostgreSQL", "Supabase", "Database"],
+        github: "https://github.com/Kilian-MINETTO-E-I/maison-ondine",
+        live: "https://maison-ondin-eta.vercel.app/",
+        image: new URL('@/assets/img/maison-ondine.webp', import.meta.url).href
+      },
+      {
+        id: 2,
         title: "Les Bebous Kawai",
         description: "Projet e-commerce réalisé pour un client",
-        tags: ["Symfony", "Responsive", "Stripe", "Database", "Docker", "Nuxt.js", "API"],
+        tags: ["Symfony", "Responsive", "Stripe", "Database", "Docker", "Nuxt.js", "API", "CI/CD"],
         github: null,
         live: "https://lesbebouskawai.com/",
         image: new URL('@/assets/img/lesbebouskawai.webp', import.meta.url).href
       },
       {
-        id: 2,
+        id: 3,
         title: "Solar System",
         description: "Projet personnel ThreeJs du système solaire",
         tags: ["Three.js", "Node.js"],
@@ -33,22 +42,13 @@ export default {
         image: new URL('@/assets/img/solarsystem.jpg', import.meta.url).href
       },
       {
-        id: 3,
+        id: 4,
         title: "Earth",
         description: "Projet Three.js de la terre, réalisé avec des shaders",
         tags: ["Three.js", "GLSL", "Shaders"],
         github: "https://github.com/KMinetto/Earth",
         live: "https://earth-wine.vercel.app/",
         image: new URL('@/assets/img/earth.webp', import.meta.url).href
-      },
-      {
-        id: 4,
-        title: "Soie Chic",
-        description: "Projet E-commerce",
-        tags: ["Symfony", "Stripe", "Database", "Docker"],
-        github: null, // Code privé
-        live: null,
-        image: new URL('@/assets/img/soiechic.jpg', import.meta.url).href
       },
       {
         id: 5,
@@ -82,7 +82,7 @@ export default {
     
     <div class="filter-buttons">
       <button 
-        v-for="tag in ['all', 'Symfony', 'Three.js', 'Nuxt.js', 'Database', 'Docker', 'API']"
+        v-for="tag in ['all', 'Symfony', 'Three.js', 'Nuxt.js', 'GSAP', 'Database', 'Docker', 'API', 'TypeScript', 'Vue.js', 'CI/CD']"
         :key="tag"
         @click="activeFilter = tag"
         :class="{ active: activeFilter === tag }"
